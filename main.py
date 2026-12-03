@@ -13,7 +13,8 @@ two words.
 Deterministic: a constant line, no input, no network, no randomness.
 main() checks the gate (UTF-8, 1-140 characters, one non-blank line)
 before writing exactly those bytes, no trailing newline, then reads
-the file back and compares.
+the file back and compares byte for byte. Fixer revision: the gate
+and readback stay explicit so a bad edit fails loudly, not silently.
 """
 
 import os
@@ -28,9 +29,10 @@ MAX_CHARS = 140
 
 
 def gate_ok(text: str) -> bool:
+    """True only for one non-blank line inside the character cap."""
     if not 1 <= len(text) <= MAX_CHARS:
         return False
-    if not text.strip():
+    if text != text.strip():
         return False
     return "\n" not in text and "\r" not in text
 
