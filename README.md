@@ -1,8 +1,8 @@
 # Late Line, Big Laugh — syukuran entry
 
 [![Late Line, Big Laugh](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/syukuran/makefun-lateline-1202-syukuran/rank.svg)](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/syukuran/makefun-lateline-1202-syukuran/reward.svg)](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/berkahmuse/makefun-lateline-1202-syukuran/rank.svg)](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/berkahmuse/makefun-lateline-1202-syukuran/reward.svg)](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 Entry for [Late Line, Big Laugh](https://make.fun/competitions/u-adzinsyariif-late-line-big-laugh-5cda898d)
 on [make.fun](https://make.fun): one short line, 140 characters or
